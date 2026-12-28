@@ -1,0 +1,6 @@
+{
+  "name": "ግእዝ ሒሳብ ጫወታ",
+  "description": "A modern Ethiopian crossmath puzzle game with Ge'ez numerals, daily challenges, smart hints, custom pentatonic sound effects, leaderboards, dark mode, and Ethiopian historical site photo backgrounds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
